@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # KYNETIC SENTRA v1.0.0 
 **AI Secure Data Intelligence Platform**
 
@@ -169,3 +170,7 @@ npm run dev
 
 ### Option B: Cloud (Vercel)
 The repository contains native `vercel.json` and Python wrappers. Run `npx vercel --prod` and deploy directly as a serverless monolithic application with static frontend routing. Ensure `GROQ_API_KEY` is added to your Vercel Environment Variables.
+=======
+# SENTRA
+AI-Powered Secure Data Intelligence and Threat Analysis Platform.
+>>>>>>> origin/main
