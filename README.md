@@ -1,12 +1,12 @@
 <<<<<<< HEAD
-# KYNETIC SENTRA v1.0.0 
+#  SENTRA v1.0.0 
 **AI Secure Data Intelligence Platform**
 
 🔴 **Live Demo:** [https://sentra-v2-two.vercel.app/](https://sentra-v2-two.vercel.app/)
 
-Welcome to **Kynetic Sentra** — an advanced Forensic-First Security Operations Center (SOC) designed to act as a centralized **AI Gateway, Data Scanner, Log Analyzer, and Risk Engine**. 
+Welcome to ** Sentra** — an advanced Forensic-First Security Operations Center (SOC) designed to act as a centralized **AI Gateway, Data Scanner, Log Analyzer, and Risk Engine**. 
 
-Built from the ground up for high-stakes enterprise environments, Kynetic Sentra bridges the gap between deterministic rule-based scanning and generative AI threat modeling, utilizing the blazing-fast **Llama 3 70B Model powered by Groq's LPU™ AI Inference Technology**.
+Built from the ground up for high-stakes enterprise environments, Sentra bridges the gap between deterministic rule-based scanning and generative AI threat modeling, utilizing the blazing-fast **Llama 3 70B Model powered by Groq's LPU™ AI Inference Technology**.
 
 ---
 
