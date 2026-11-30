@@ -51,7 +51,7 @@ Response Payload
 
 ## 📊 3. Deep Log File Processing (MANDATORY)
 
-Kynetic Sentra places a heavy emphasis on parsing server logs, API responses, errors, and debug traces. 
+ Sentra places a heavy emphasis on parsing server logs, API responses, errors, and debug traces. 
 
 ### 3.1 Log Analyzer Detection Layer
 1. **Sensitive Data Detection (PII & Secrets):**
@@ -138,7 +138,7 @@ Designed with a custom "Silent Cyberpunk" dark-mode glassmorphic UI using React 
 
 ## 🚦 7. Deployment & Operations
 
-Kynetic Sentra is entirely production-ready.
+ Sentra is entirely production-ready.
 
 ### Environment Preparation
 Create a `.env` file in the `backend/` directory. Get your **Groq API Key** at [console.groq.com](https://console.groq.com).
