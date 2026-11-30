@@ -12,7 +12,7 @@ Built from the ground up for high-stakes enterprise environments, Sentra bridges
 
 ## 👁️ 1. Overview & Objective
 
-Modern security pipelines suffer from log pollution, data exfiltration via chat, and correlation blindspots. The objective of Kynetic Sentra is to support multi-source data ingestion and intelligent analysis to intercept vulnerabilities *before* they proliferate.
+Modern security pipelines suffer from log pollution, data exfiltration via chat, and correlation blindspots. The objective of Sentra is to support multi-source data ingestion and intelligent analysis to intercept vulnerabilities *before* they proliferate.
 
 ### Supported Input Types
 The platform provides robust ingestion for:
